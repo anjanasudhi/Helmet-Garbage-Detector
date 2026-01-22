@@ -1,0 +1,61 @@
+Download Methods
+Method 1: Manual Download (Easiest)
+
+Copy each file content above
+On your Raspberry Pi, create files:
+
+bashmkdir ~/helmet-garbage-detector
+cd ~/helmet-garbage-detector
+
+# Create each file
+nano garbage_detector.py    # Paste content, Ctrl+X, Y, Enter
+nano .env.example
+nano .gitignore
+nano requirements.txt
+nano LICENSE
+nano README.md
+nano SETUP.md
+nano quick_setup.sh
+chmod +x quick_setup.sh
+Method 2: Create ZIP Archive
+On your computer:
+
+Create folder: helmet-garbage-detector
+Create all files with content above
+Compress to ZIP
+Transfer to Raspberry Pi via USB or SCP
+
+bash# On Raspberry Pi
+unzip helmet-garbage-detector.zip
+cd helmet-garbage-detector
+Method 3: Use Git (Once Published)
+bashgit clone https://github.com/yourusername/helmet-garbage-detector.git
+cd helmet-garbage-detector
+
+Directory Structure
+Your final structure should be:
+helmet-garbage-detector/
+├── garbage_detector.py      ← Main application
+├── requirements.txt         ← Python dependencies
+├── .env.example            ← Configuration template
+├── .env                    ← Your actual config (create from .env.example)
+├── .gitignore              ← Git ignore file
+├── LICENSE                 ← MIT License
+├── README.md               ← Project overview
+├── SETUP.md                ← Setup instructions
+├── quick_setup.sh          ← Setup automation script
+└── detections/             ← Created automatically for saved images
+
+First Run Checklist
+
+ All files created
+ Dependencies installed (pip3 install -r requirements.txt)
+ Camera enabled and tested
+ GPS connected and tested
+ .env file created and configured
+ API key obtained and added
+ Gmail app password generated and added
+ Tested with python3 garbage_detector.py
+
+
+Ready to deploy! 🚀
